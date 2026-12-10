@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "app/globals.css"
+        ],
+        "createdAt": "2026-12-10T11:10:18.478Z",
+        "reason": "Claude: .watermark is an aria-hidden decorative hatch-pattern fill (repeating-linear-gradient clipped to giant outline letters) replicating the user-requested Endfield hatched watermark; not gradient text on content"
+      }
+    ]
+  }
+}
